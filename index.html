@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estimateur Immobilier Belgique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Estimateur Immobilier Expert pour la Belgique</h1>
+    </header>
+    <main>
+        <div class="estimator-container">
+            <h2>Estimez votre bien en quelques clics</h2>
+            <form id="estimator-form">
+                <div class="form-group">
+                    <label for="postal-code">Code Postal</label>
+                    <input type="text" id="postal-code" name="postal-code" required pattern="[0-9]{4}">
+                </div>
+                <div class="form-group">
+                    <label for="property-type">Type de bien</label>
+                    <select id="property-type" name="property-type">
+                        <option value="house">Maison</option>
+                        <option value="apartment">Appartement</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="living-area">Surface habitable (m²)</label>
+                    <input type="number" id="living-area" name="living-area" required min="0">
+                </div>
+                <div class="form-group">
+                    <label for="bedrooms">Nombre de chambres</label>
+                    <input type="number" id="bedrooms" name="bedrooms" required min="0">
+                </div>
+                <div class="form-group" id="land-area-group">
+                    <label for="land-area">Surface du terrain (m²)</label>
+                    <input type="number" id="land-area" name="land-area" min="0">
+                </div>
+                <button type="submit" class="submit-btn">Estimer</button>
+            </form>
+            <div id="result-container" style="display: none;">
+                <h3>Estimation du prix de votre bien :</h3>
+                <p id="estimated-price"></p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2024 Estimateur Immobilier Belgique</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
